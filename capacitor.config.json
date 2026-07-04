@@ -1,0 +1,9 @@
+{
+  "appId": "com.clnotebook.app",
+  "appName": "cl-notebook",
+  "webDir": "public",
+  "server": {
+    "url": "https://REPLACE-WITH-YOUR-APP.fly.dev",
+    "cleartext": false
+  }
+}

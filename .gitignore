@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.local
+
+# Next.js
+.next/
+next-env.d.ts
+
+# Local SQLite database + uploaded document bytes
+/data/

@@ -1,0 +1,16 @@
+node_modules
+.next
+data
+.env
+.env.*
+!.env.example
+.git
+ios
+android
+native
+capacitor.config.json
+SETUP-ios.md
+*.log
+npm-debug.log*
+.DS_Store
+scripts/_*.mjs
